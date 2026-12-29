@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Leila</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="nav">
+            <a href="index.html" class="mark">LA</a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="skills.html">Skills</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <a href="contact.html" class="nav-cta">Let's Talk!</a>
+
+            <button class="burger" id="burgerBtn"
+                aria-label="Toggle menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="contact-section">
+            <div class="wrap">
+
+                <div class="contact-head">
+                    <span class="section-num">Get in touch</span>
+                    <h1>Have a fun idea?
+                        <span>Let's create it!</span>
+                    </h1>
+                    <p>
+                        Have a project in mind or want to work together?
+                        Send me a message!
+                    </p>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name"
+                            name="name" placeholder="Enter your name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email"
+                            name="email" placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject"
+                            name="subject" placeholder="What's this about?" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" name="message"
+                            rows="6" placeholder="Write your message here..."
+                            required></textarea>
+                    </div>
+
+                    <button type="submit" class="nav-cta">
+                        Send Message
+                    </button>
+
+                    <p id="formMessage" hidden></p>
+
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <script src="./js/script.js"></script>
+
+</body>
+</html>

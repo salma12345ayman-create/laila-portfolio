@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laila Ahmed — Graphic Designer</title>
+<meta name="description" content="Portfolio of Laila Ahmed, graphic designer specializing in social media design, branding and AI-generated visual content.">
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+<link rel="stylesheet" href="./css/style.css">
+
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header>
+  <div class="nav">
+    <a href="index.html" class="mark">LA</a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="skills.html">Skills</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <a href="contact.html" class="nav-cta">Let's Talk!</a>
+
+    <button class="burger" id="burgerBtn"
+      aria-label="Toggle menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+</header>
+<!-- ============ HERO ============ -->
+<div id="top"></div>
+<section class="hero wrap">
+  <div>
+    <div class="hero-eyebrow"><span class="dot"></span>Egypt · Open to new projects</div>
+    <h1>Laila Ahmed — <em>graphic designer</em> shaping brands.</h1>
+    <p class="hero-sub">1.5 years designing social media content, brand identities and AI-driven visuals for agencies and independent clients — turning a brief into a consistent, memorable look.</p>
+    <div class="hero-cta">
+      <a href="projects.html" class="btn btn-solid">View my work</a>
+      <a href="contact.html" class="btn btn-outline">Say hello</a>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <img class="hero-photo" src="./image/laila.jpeg" alt="Laila">
+    <div class="hero-tag"><strong>1.5+ yrs</strong>social &amp; brand design</div>
+  </div>
+</section>
+
+<!-- ============ PROJECT VIEWER ============ -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal-box">
+    <div class="modal-caption">
+      <span id="modalCat"></span>
+      <h4 id="modalTitle"></h4>
+    </div>
+    <div class="modal-stack" id="modalStack"></div>
+  </div>
+  <button class="modal-close" id="modalClose" aria-label="Close preview">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#210313" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+  </button>
+</div>
+<script src="./js/script.js"></script>
+</body>
+</html>

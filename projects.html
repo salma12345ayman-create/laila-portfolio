@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Laila</title>
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+<header>
+  <div class="nav">
+    <a href="index.html" class="mark">LA</a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="skills.html">Skills</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <a href="contact.html" class="nav-cta">Let's Talk!</a>
+
+    <button class="burger" id="burgerBtn"
+      aria-label="Toggle menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+</header>
+<!-- ============ WORK GALLERY (filterable) ============ -->
+<section class="work" id="work">
+  <div class="wrap">
+    <div class="section-head reveal in">
+      <div>
+        <span class="section-num">Selected work</span>
+        <h2>Recent projects</h2>
+      </div>
+      <p class="section-desc">Filter by category, then click any project to preview it.</p>
+    </div>
+
+    <div class="filter-tabs reveal in" id="filterTabs">
+      <button class="filter-btn active" data-filter="full-project">Full Projects</button>
+      <button class="filter-btn" data-filter="branding">Logo &amp; Brand Identity</button>
+      <button class="filter-btn" data-filter="social">Social Media Design</button>
+    </div>
+
+    <div class="gallery" id="gallery">
+      <!-- Full Projects: only Secret and Tijaraty. Cover image shows
+           outside as usual; clicking cascades the rest of the project. -->
+      <div class="tile" data-filter="full-project" data-title="Secret — Full Project" data-cat="Full Project" data-rows="[[&quot;s1.jpg&quot;], [&quot;s2.jpg&quot;], [&quot;s3.jpg&quot;], [&quot;s4.jpg&quot;], [&quot;s5.jpg&quot;], [&quot;s6.jpg&quot;], [&quot;s7.jpg&quot;], [&quot;s8.jpg&quot;], [&quot;s9.jpg&quot;], [&quot;s10.jpg&quot;], [&quot;s11.jpg&quot;], [&quot;s12.jpg&quot;], [&quot;s13.jpg&quot;], [&quot;s14.jpg&quot;], [&quot;s15.jpg&quot;], [&quot;s16.jpg&quot;], [&quot;s17.jpg&quot;], [&quot;s18.jpg&quot;], [&quot;s19.jpg&quot;], [&quot;s20.jpg&quot;], [&quot;s21.jpg&quot;], [&quot;s22.jpg&quot;], [&quot;s23.jpg&quot;], [&quot;s24.jpg&quot;], [&quot;s25.jpg&quot;], [&quot;s26.jpg&quot;], [&quot;s27.jpg&quot;], [&quot;s28.jpg&quot;], [&quot;s29.jpg&quot;], [&quot;s30.jpg&quot;], [&quot;s31.jpg&quot;], [&quot;s32.jpg&quot;], [&quot;s33.jpg&quot;], [&quot;s34.jpg&quot;], [&quot;s35.jpg&quot;], [&quot;1.jpg&quot;, &quot;2.jpg&quot;, &quot;3.jpg&quot;], [&quot;4.jpg&quot;, &quot;5.jpg&quot;, &quot;6.jpg&quot;], [&quot;7.jpg&quot;, &quot;8.jpg&quot;, &quot;9.jpg&quot;], [&quot;s39.jpg&quot;]]">
+        <img src="./image/s1.jpg" alt="Secret — Full Project">
+        <div class="tile-caption">
+    <span>Full Project</span>
+    Secret — Full Project
+    <p>A complete creative project showcasing a collection of visual designs.</p>
+</div>
+      </div>
+      <div class="tile" data-filter="full-project" data-title="Tijaraty — Full Project" data-cat="Full Project" data-rows="[[&quot;t1.jpg&quot;], [&quot;t2.jpg&quot;], [&quot;t3.jpg&quot;], [&quot;t4.jpg&quot;], [&quot;t5.jpg&quot;], [&quot;t6.jpg&quot;], [&quot;t7.jpg&quot;], [&quot;t8.jpg&quot;], [&quot;t9.jpg&quot;], [&quot;t10.jpg&quot;], [&quot;t11.jpg&quot;], [&quot;t12.jpg&quot;], [&quot;t13.jpg&quot;], [&quot;t14.jpg&quot;], [&quot;t15.jpg&quot;], [&quot;t16.jpg&quot;], [&quot;t17.jpg&quot;], [&quot;t18.jpg&quot;], [&quot;t19.jpg&quot;], [&quot;t20.jpg&quot;]]">
+        <img src="./image/t1.jpg" alt="Tijaraty — Full Project">
+        <div class="tile-caption">
+    <span>Full Project</span>
+    Tijaraty — Full Project
+    <p>A complete branding project showcasing creative visuals and a cohesive brand identity.</p>
+</div>
+      </div>
+
+     
+      <!-- Logo & Brand Identity -->
+      <div class="tile" data-filter="branding" data-title="Dountsaya — Brand Identity" data-cat="Logo &amp; Brand Identity">
+        <img src="./image/logo1.jpg" alt="Dountsaya — Brand Identity">
+        <div class="tile-caption">
+    <span>Logo &amp; Brand Identity</span>
+    Dountsaya — Brand Identity
+    <p>A playful visual identity created to give the brand a fun and memorable personality.</p>
+</div>
+      </div>
+      <div class="tile" data-filter="branding" data-title="Taby — Brand Identity" data-cat="Logo &amp; Brand Identity">
+        <img src="./image/logo2.jpg" alt="Taby — Brand Identity">
+        <div class="tile-caption">
+    <span>Logo &amp; Brand Identity</span>
+    Taby — Brand Identity
+    <p>A clean and distinctive brand identity designed to reflect the brand's unique character.</p>
+</div>
+      </div>
+      <div class="tile" data-filter="branding" data-title="Soknh — Brand Identity" data-cat="Logo &amp; Brand Identity">
+        <img src="./image/logo3.jpg" alt="Soknh — Brand Identity">
+        <div class="tile-caption">
+    <span>Logo &amp; Brand Identity</span>
+    Soknh — Brand Identity
+    <p>A visual identity concept focused on creating a warm and welcoming brand image.</p>
+</div>
+      </div>
+
+      <!-- Social Media Design -->
+      <div class="tile" data-filter="social" data-title="Ahlan Korea — Social Media Plan" data-cat="Social Media Design">
+        <img src="./image/so1.jpg" alt="Ahlan Korea — Social Media Plan">
+        <div class="tile-caption">
+    <span>Social Media Design</span>
+    Ahlan Korea — Social Media Plan
+    <p>A social media design concept inspired by Korean culture and its visual style.</p>
+</div>
+      </div>
+      <div class="tile" data-filter="social" data-title="Kedical — Social Media Plan" data-cat="Social Media Design">
+        <img src="./image/so2.jpg" alt="Kedical — Social Media Plan">
+        <div class="tile-caption">
+    <span>Social Media Design</span>
+    Kedical — Social Media Plan
+    <p>A healthcare social media design concept focused on presenting medical information in a clear and approachable way.</p>
+</div>
+      </div>
+      <div class="tile" data-filter="social" data-title="Fiftella — Social Media Plan" data-cat="Social Media Design">
+        <img src="./image/so3.jpg" alt="Fiftella — Social Media Plan">
+        <div class="tile-caption">
+    <span>Social Media Design</span>
+    Fiftella — Social Media Plan
+    <p>A beauty-focused social media design concept created to showcase the brand's products with an engaging visual style.</p>
+</div>
+      </div>
+      <div class="tile" data-filter="social" data-title="Fitverse — English — Social Media Plan" data-cat="Social Media Design">
+        <img src="./image/so4.jpg" alt="Fitverse — English — Social Media Plan">
+        <div class="tile-caption">
+    <span>Social Media Design</span>
+    Fitverse — English — Social Media Plan
+    <p>An English social media campaign focused on fitness, motivation, and an active lifestyle.</p>
+</div>
+      </div>
+      <div class="tile" data-filter="social" data-title="Fitverse — Arabic — Social Media Plan" data-cat="Social Media Design">
+        <img src="./image/so5.jpg" alt="Fitverse — Arabic — Social Media Plan">
+        <div class="tile-caption">
+    <span>Social Media Design</span>
+    Fitverse — Arabic — Social Media Plan
+    <p>An Arabic social media campaign designed to encourage fitness, healthy habits, and an active lifestyle.</p>
+</div>
+      </div>
+      <div class="tile" data-filter="social" data-title="Kedical — Social Media Plan" data-cat="Social Media Design">
+        <img src="./image/so6.jpg" alt="Kedical — Social Media Plan">
+        <div class="tile-caption">
+    <span>Social Media Design</span>
+    Kedical — Social Media Plan
+    <p>A modern social media design created to present healthcare content in a clear and engaging way.</p>
+</div>
+      </div>
+  </div>
+</section>
+<!-- PROJECT PREVIEW MODAL -->
+<div class="modal-overlay" id="modalOverlay">
+    <div class="modal-content">
+        <button class="modal-close" id="modalClose">&times;</button>
+
+        <div class="modal-header">
+            <h2 id="modalTitle"></h2>
+            <p id="modalCat"></p>
+        </div>
+
+        <div class="modal-stack" id="modalStack"></div>
+    </div>
+</div>
+<script src="./js/script.js"></script>    
+</body>
+</html>
